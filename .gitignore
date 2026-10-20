@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+
+# React
+node_modules/
+dist/
+build/
+
+# Local database files
+*.db
+instance/
+
+# Editor and OS files
+.vscode/
+.DS_Store
